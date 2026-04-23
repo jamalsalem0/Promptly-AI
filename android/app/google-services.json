@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091105039448",
+    "project_id": "promptly-ai-be9d1",
+    "storage_bucket": "promptly-ai-be9d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091105039448:android:310744da4daff09f09162d",
+        "android_client_info": {
+          "package_name": "com.example.promptly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7LrUi-DnrQmuBxMznPQVbWo6zxkEzQGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
